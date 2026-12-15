@@ -4,7 +4,7 @@
    
 @font-face {
   font-family: 'CaslonAntique';
-  src: url('/CaslonAntique.ttf') format('truetype');
+  src: url('../fonts/CaslonAntique.ttf') format('truetype');
 }
 
 .subPage p, footer, #authorNotes, .archiveTable {
